@@ -1,0 +1,104 @@
+line_id,line_name,color,mode,segment,seq,station,minutes_from_prev
+B,Bogor Line,#E4002B,KRL,B1,1,Jakarta Kota,0
+B,Bogor Line,#E4002B,KRL,B1,2,Jayakarta,2
+B,Bogor Line,#E4002B,KRL,B1,3,Mangga Besar,2
+B,Bogor Line,#E4002B,KRL,B1,4,Sawah Besar,2
+B,Bogor Line,#E4002B,KRL,B1,5,Juanda,2
+B,Bogor Line,#E4002B,KRL,B1,6,Gondangdia,3
+B,Bogor Line,#E4002B,KRL,B1,7,Cikini,2
+B,Bogor Line,#E4002B,KRL,B1,8,Manggarai,3
+B,Bogor Line,#E4002B,KRL,B1,9,Tebet,3
+B,Bogor Line,#E4002B,KRL,B1,10,Cawang,3
+B,Bogor Line,#E4002B,KRL,B1,11,Duren Kalibata,3
+B,Bogor Line,#E4002B,KRL,B1,12,Pasar Minggu Baru,2
+B,Bogor Line,#E4002B,KRL,B1,13,Pasar Minggu,3
+B,Bogor Line,#E4002B,KRL,B1,14,Tanjung Barat,3
+B,Bogor Line,#E4002B,KRL,B1,15,Lenteng Agung,3
+B,Bogor Line,#E4002B,KRL,B1,16,Universitas Pancasila,2
+B,Bogor Line,#E4002B,KRL,B1,17,Universitas Indonesia,3
+B,Bogor Line,#E4002B,KRL,B1,18,Pondok Cina,2
+B,Bogor Line,#E4002B,KRL,B1,19,Depok Baru,3
+B,Bogor Line,#E4002B,KRL,B1,20,Depok,3
+B,Bogor Line,#E4002B,KRL,B1,21,Citayam,5
+B,Bogor Line,#E4002B,KRL,B1,22,Bojong Gede,5
+B,Bogor Line,#E4002B,KRL,B1,23,Cilebut,4
+B,Bogor Line,#E4002B,KRL,B1,24,Bogor,8
+B,Bogor Line,#E4002B,KRL,B2,1,Citayam,0
+B,Bogor Line,#E4002B,KRL,B2,2,Pondok Rajeg,4
+B,Bogor Line,#E4002B,KRL,B2,3,Cibinong,4
+B,Bogor Line,#E4002B,KRL,B2,4,Gunung Putri,4
+B,Bogor Line,#E4002B,KRL,B2,5,Nambo,5
+C,Cikarang Loop Line,#0072CE,KRL,C1,1,Cikarang,0
+C,Cikarang Loop Line,#0072CE,KRL,C1,2,Metland Telaga Murni,6
+C,Cikarang Loop Line,#0072CE,KRL,C1,3,Cibitung,4
+C,Cikarang Loop Line,#0072CE,KRL,C1,4,Tambun,4
+C,Cikarang Loop Line,#0072CE,KRL,C1,5,Bekasi Timur,4
+C,Cikarang Loop Line,#0072CE,KRL,C1,6,Bekasi,3
+C,Cikarang Loop Line,#0072CE,KRL,C1,7,Kranji,4
+C,Cikarang Loop Line,#0072CE,KRL,C1,8,Cakung,4
+C,Cikarang Loop Line,#0072CE,KRL,C1,9,Klender Baru,3
+C,Cikarang Loop Line,#0072CE,KRL,C1,10,Buaran,3
+C,Cikarang Loop Line,#0072CE,KRL,C1,11,Klender,3
+C,Cikarang Loop Line,#0072CE,KRL,C1,12,Jatinegara,5
+C,Cikarang Loop Line,#0072CE,KRL,C2,1,Manggarai,0
+C,Cikarang Loop Line,#0072CE,KRL,C2,2,Sudirman,4
+C,Cikarang Loop Line,#0072CE,KRL,C2,3,Karet,2
+C,Cikarang Loop Line,#0072CE,KRL,C2,4,Tanah Abang,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,5,Duri,4
+C,Cikarang Loop Line,#0072CE,KRL,C2,6,Angke,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,7,Kampung Bandan,4
+C,Cikarang Loop Line,#0072CE,KRL,C2,8,Rajawali,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,9,Kemayoran,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,10,Pasar Senen,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,11,Gang Sentiong,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,12,Kramat,2
+C,Cikarang Loop Line,#0072CE,KRL,C2,13,Pondok Jati,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,14,Jatinegara,3
+C,Cikarang Loop Line,#0072CE,KRL,C2,15,Manggarai,6
+R,Rangkasbitung Line,#00A651,KRL,R1,1,Tanah Abang,0
+R,Rangkasbitung Line,#00A651,KRL,R1,2,Palmerah,3
+R,Rangkasbitung Line,#00A651,KRL,R1,3,Kebayoran,4
+R,Rangkasbitung Line,#00A651,KRL,R1,4,Pondok Ranji,4
+R,Rangkasbitung Line,#00A651,KRL,R1,5,Jurang Mangu,3
+R,Rangkasbitung Line,#00A651,KRL,R1,6,Sudimara,3
+R,Rangkasbitung Line,#00A651,KRL,R1,7,Rawa Buntu,3
+R,Rangkasbitung Line,#00A651,KRL,R1,8,Serpong,4
+R,Rangkasbitung Line,#00A651,KRL,R1,9,Cisauk,5
+R,Rangkasbitung Line,#00A651,KRL,R1,10,Cicayur,4
+R,Rangkasbitung Line,#00A651,KRL,R1,11,Parung Panjang,6
+R,Rangkasbitung Line,#00A651,KRL,R1,12,Cilejit,6
+R,Rangkasbitung Line,#00A651,KRL,R1,13,Daru,4
+R,Rangkasbitung Line,#00A651,KRL,R1,14,Tenjo,5
+R,Rangkasbitung Line,#00A651,KRL,R1,15,Tigaraksa,6
+R,Rangkasbitung Line,#00A651,KRL,R1,16,Cikoya,6
+R,Rangkasbitung Line,#00A651,KRL,R1,17,Maja,6
+R,Rangkasbitung Line,#00A651,KRL,R1,18,Citeras,5
+R,Rangkasbitung Line,#00A651,KRL,R1,19,Rangkasbitung,5
+T,Tangerang Line,#8B4513,KRL,T1,1,Duri,0
+T,Tangerang Line,#8B4513,KRL,T1,2,Grogol,3
+T,Tangerang Line,#8B4513,KRL,T1,3,Pesing,3
+T,Tangerang Line,#8B4513,KRL,T1,4,Taman Kota,3
+T,Tangerang Line,#8B4513,KRL,T1,5,Bojong Indah,3
+T,Tangerang Line,#8B4513,KRL,T1,6,Rawa Buaya,3
+T,Tangerang Line,#8B4513,KRL,T1,7,Kalideres,3
+T,Tangerang Line,#8B4513,KRL,T1,8,Poris,3
+T,Tangerang Line,#8B4513,KRL,T1,9,Batu Ceper,3
+T,Tangerang Line,#8B4513,KRL,T1,10,Tanah Tinggi,3
+T,Tangerang Line,#8B4513,KRL,T1,11,Tangerang,3
+P,Tanjung Priok Line,#F06FAE,KRL,P1,1,Jakarta Kota,0
+P,Tanjung Priok Line,#F06FAE,KRL,P1,2,Kampung Bandan,4
+P,Tanjung Priok Line,#F06FAE,KRL,P1,3,Ancol,4
+P,Tanjung Priok Line,#F06FAE,KRL,P1,4,Tanjung Priok,4
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,1,Lebak Bulus,0
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,2,Fatmawati,4
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,3,Cipete Raya,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,4,Haji Nawi,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,5,Blok A,3
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,6,Blok M,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,7,ASEAN,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,8,Senayan,3
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,9,Istora,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,10,Bendungan Hilir,3
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,11,Setiabudi,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,12,Dukuh Atas,2
+M,MRT Jakarta Utara-Selatan,#7B2D8E,MRT,M1,13,Bundaran HI,2

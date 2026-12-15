@@ -1,0 +1,7 @@
+station_a,line_a,station_b,line_b,minutes,note
+Manggarai,B,Manggarai,C,6,pindah peron di Stasiun Manggarai
+Jakarta Kota,B,Jakarta Kota,P,4,pindah peron di Stasiun Jakarta Kota
+Kampung Bandan,C,Kampung Bandan,P,5,pindah peron di Stasiun Kampung Bandan
+Tanah Abang,C,Tanah Abang,R,5,pindah peron di Stasiun Tanah Abang
+Duri,C,Duri,T,5,pindah peron di Stasiun Duri
+Sudirman,C,Dukuh Atas,M,10,jalan kaki antara Stasiun Sudirman dan Stasiun MRT Dukuh Atas
